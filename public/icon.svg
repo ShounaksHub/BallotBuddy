@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#12784d"/>
+  <circle cx="256" cy="208" r="92" fill="#fbfdfb"/>
+  <path d="M132 390c26-70 72-106 124-106s98 36 124 106" fill="none" stroke="#fbfdfb" stroke-width="42" stroke-linecap="round"/>
+  <path d="M181 209c26 24 52 36 78 36s50-12 72-36" fill="none" stroke="#12784d" stroke-width="24" stroke-linecap="round"/>
+  <text x="256" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#fbfdfb">CL</text>
+</svg>

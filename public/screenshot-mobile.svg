@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#fbfdfb"/>
+  <rect x="16" y="18" width="358" height="160" rx="8" fill="#12784d"/>
+  <text x="34" y="62" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff">ConnectLocals</text>
+  <text x="34" y="98" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">Alipurduar live</text>
+  <rect x="16" y="196" width="358" height="46" rx="8" fill="#fff0ef"/>
+  <rect x="16" y="262" width="358" height="136" rx="8" fill="#eef6f1"/>
+  <rect x="16" y="414" width="358" height="136" rx="8" fill="#eef6f1"/>
+  <rect x="16" y="566" width="358" height="136" rx="8" fill="#eef6f1"/>
+  <rect x="0" y="772" width="390" height="72" fill="#ffffff"/>
+</svg>
