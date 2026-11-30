@@ -1,0 +1,25 @@
+<svg width="1100" height="280" viewBox="0 0 1100 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="280" rx="16" fill="#070a10"/>
+  <rect x="0.5" y="0.5" width="1099" height="279" rx="15.5" stroke="#ffffff" stroke-opacity="0.1"/>
+  <!-- Ballot Check Emblem -->
+  <g transform="translate(76, 82)">
+    <rect width="112" height="112" rx="22" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+    <path d="M32 58L49 75L82 40" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70">
+      <animate attributeName="stroke-dashoffset" values="70;0;0;70" keyTimes="0;0.35;0.85;1" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="224" y="120" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="800">
+    BallotBuddy <tspan fill="#34d399">Civic Guide</tspan>
+  </text>
+  <text x="226" y="156" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17.5">
+    Neutral Election Assistant · India · US · UK · Powered by @google/genai &amp; Next.js 16
+  </text>
+  <g transform="translate(226, 184)">
+    <rect width="144" height="30" rx="15" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="22" y="20" fill="#a7f3d0" font-family="ui-monospace, Menlo, monospace" font-size="12">Next.js 16.2</text>
+    <rect x="158" width="160" height="30" rx="15" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="178" y="20" fill="#bae6fd" font-family="ui-monospace, Menlo, monospace" font-size="12">@google/genai</text>
+    <rect x="332" width="146" height="30" rx="15" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="354" y="20" fill="#fde68a" font-family="ui-monospace, Menlo, monospace" font-size="12">Zod + Vitest</text>
+  </g>
+</svg>

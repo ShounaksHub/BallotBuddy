@@ -1,3 +1,17 @@
+<div align="center">
+  <img src="docs/assets/ballot-banner.svg" alt="BallotBuddy Civic Guide Banner" width="100%" />
+  <br /><br />
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+    <img src="https://img.shields.io/badge/@google/genai-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
+    <img src="https://img.shields.io/badge/Firebase-Hosting-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+    <img src="https://img.shields.io/badge/Vitest-Zod-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  </p>
+  <img src="docs/assets/ballot-demo.gif" alt="BallotBuddy Civic Assistant Demo" width="84%" />
+</div>
+
+<br />
+
 # BallotBuddy - Election Guide Assistant
 
 BallotBuddy is a neutral, conversational civic education assistant that helps users understand how elections work without dense legal language.
