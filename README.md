@@ -29,6 +29,8 @@ BallotBuddy is a neutral, conversational civic education assistant that helps us
 - Includes guided prompt chips, a timeline panel, short recaps, and a rotating 3-question quiz.
 - Stays neutral and educational. It does not promote parties, candidates, or ideologies.
 
+For registration deadlines, eligibility, polling locations, and other time-sensitive requirements, confirm the information with the relevant official election authority. The assistant is an educational guide, not an official election service.
+
 ## Google Services integration
 
 The app uses **two Google services**:
